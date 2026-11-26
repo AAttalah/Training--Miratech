@@ -1,8 +1,14 @@
 # Build output
+.history
 [Bb]in/
 [Oo]bj/
 [Dd]ebug/
 [Rr]elease/
+
+# Calculator build and IDE output
+/Calculator/bin/
+/Calculator/obj/
+/Calculator/.vs/
 
 # Visual Studio
 .vs/
