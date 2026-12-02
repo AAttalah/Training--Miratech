@@ -1,0 +1,4 @@
+﻿<Solution>
+  <Project Path="Empolyees small App.csproj" />
+  <Project Path="..\Employees_Small_App\Employees_Small_App.csproj" />
+</Solution>
